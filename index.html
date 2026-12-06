@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#09090b" id="theme-color-meta" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("mr-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description" content="MR CONSTRUCTION — Building Your Vision. Creating Your Future. Your Trusted Partner in Quality Construction & Development." />
+  <meta property="og:title" content="MR CONSTRUCTION | Digital Business Profile" />
+  <meta property="og:description" content="Building Your Vision. Creating Your Future. Tap to rate on Google, call, enquire on WhatsApp, follow on Instagram, or save contact." />
+  <meta property="og:image" content="assets/mr-construction-logo.jpg" />
+  <meta property="og:type" content="website" />
+  <title>MR CONSTRUCTION | Digital Business Profile</title>
+  <link rel="icon" type="image/jpeg" href="assets/mr-construction-logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/mr-construction-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle architectural blueprint background layer -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-pattern"></div>
+    <div class="bg-glow-top"></div>
+    <div class="bg-glow-bottom"></div>
+  </div>
+
+  <main class="page-wrapper">
+    <article class="profile-card" aria-label="MR CONSTRUCTION Digital Business Card">
+      <!-- Architectural corner accents -->
+      <span class="corner-accent corner-tl" aria-hidden="true"></span>
+      <span class="corner-accent corner-tr" aria-hidden="true"></span>
+
+      <!-- Top-right White / Black Theme Switcher -->
+      <div class="card-topbar reveal" style="--delay: 0ms;">
+        <div class="theme-switcher" role="group" aria-label="Theme preference">
+          <button
+            type="button"
+            class="theme-option"
+            data-theme-choice="dark"
+            aria-label="Black theme"
+            aria-pressed="true"
+            title="Black theme"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <span>Dark</span>
+          </button>
+          <button
+            type="button"
+            class="theme-option"
+            data-theme-choice="light"
+            aria-label="White theme"
+            aria-pressed="false"
+            title="White theme"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span>Light</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Header / Brand Identity -->
+      <header class="brand-header reveal" style="--delay: 0ms;">
+        <div class="logo-stage">
+          <div class="logo-aura" aria-hidden="true"></div>
+          <div class="logo-ring">
+            <img
+              src="assets/mr-construction-logo.jpg"
+              alt="MR CONSTRUCTION Official Logo"
+              class="brand-logo"
+              width="160"
+              height="160"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+
+        <p class="brand-kicker" aria-label="Company Name">MR CONSTRUCTION</p>
+        <h1 class="brand-tagline">Building Your Vision. Creating Your Future.</h1>
+        <p class="brand-subtitle">Your Trusted Partner in Quality Construction &amp; Development.</p>
+      </header>
+
+      <!-- Primary Action Buttons (Exact Required Order) -->
+      <nav class="actions-list" aria-label="Quick Actions">
+        <!-- 1. Google Reviews -->
+        <a
+          href="https://search.google.com/local/writereview?placeid=ChIJ8wIEYv-ZyzsRKfchBT7f2QA"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action-btn btn-google reveal"
+          style="--delay: 80ms;"
+        >
+          <span class="btn-icon-wrap icon-google" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+            </svg>
+          </span>
+          <span class="btn-content">
+            <span class="btn-title">Rate Us on Google ⭐</span>
+            <span class="btn-meta">Share your experience with us</span>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </span>
+        </a>
+
+        <!-- 2. Contact / Phone -->
+        <a
+          href="tel:+916301415503"
+          class="action-btn btn-call reveal"
+          style="--delay: 140ms;"
+        >
+          <span class="btn-icon-wrap icon-call" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </span>
+          <span class="btn-content">
+            <span class="btn-title">Call Us</span>
+            <span class="btn-meta">+91 63014 15503</span>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </span>
+        </a>
+
+        <!-- 3. WhatsApp Enquiry -->
+        <a
+          id="whatsapp-btn"
+          href="https://wa.me/916301415503?text=Hello%20MR%20Constructions!%20I%E2%80%99m%20interested%20in%20your%20services.%20Could%20you%20please%20share%20more%20details%20about%20your%20projects%20and%20pricing%3F%0A%0AThank%20you!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action-btn btn-whatsapp reveal"
+          style="--delay: 200ms;"
+        >
+          <span class="btn-icon-wrap icon-whatsapp" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="23" height="23" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.1 29.02l6.78-1.776a12.75 12.75 0 0 0 6.124 1.556h.006c7.06 0 12.8-5.74 12.8-12.8 0-3.42-1.332-6.634-3.75-9.052A12.717 12.717 0 0 0 16.004 3.2Zm0 23.43h-.005a10.6 10.6 0 0 1-5.405-1.478l-.388-.23-4.022 1.054 1.074-3.922-.252-.402a10.578 10.578 0 0 1-1.622-5.652c0-5.858 4.766-10.624 10.626-10.624 2.838 0 5.504 1.106 7.51 3.112a10.556 10.556 0 0 1 3.112 7.512c0 5.858-4.768 10.624-10.628 10.624Zm5.826-7.958c-.32-.16-1.89-.932-2.182-1.038-.292-.106-.504-.16-.716.16-.212.32-.822 1.038-1.008 1.25-.186.212-.372.24-.692.08-.32-.16-1.348-.496-2.568-1.584-.95-.846-1.59-1.892-1.776-2.212-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.558.16-.186.212-.32.32-.532.106-.212.054-.398-.026-.558-.08-.16-.716-1.726-.982-2.364-.258-.62-.52-.536-.716-.546-.186-.01-.398-.012-.61-.012-.212 0-.558.08-.85.398-.292.32-1.114 1.09-1.114 2.656s1.14 3.082 1.3 3.294c.16.212 2.244 3.428 5.436 4.806.76.328 1.352.524 1.814.67.762.242 1.454.208 2.002.126.61-.09 1.89-.772 2.156-1.518.266-.746.266-1.384.186-1.518-.08-.132-.292-.212-.612-.372Z"/>
+            </svg>
+          </span>
+          <span class="btn-content">
+            <span class="btn-title">Enquire on WhatsApp</span>
+            <span class="btn-meta">+91 63014 15503 &middot; Instant Project Chat</span>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </span>
+        </a>
+
+        <!-- 4. Instagram -->
+        <a
+          href="https://www.instagram.com/mr_constructions?lqvp=MW9qODhuajQ3MHM5YQ=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action-btn btn-instagram reveal"
+          style="--delay: 260ms;"
+        >
+          <span class="btn-icon-wrap icon-instagram" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#FD5949"/>
+                  <stop offset="50%" stop-color="#D6249F"/>
+                  <stop offset="100%" stop-color="#285AEB"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="20" height="20" rx="5.5" fill="none" stroke="url(#ig-grad)" stroke-width="2.1"/>
+              <circle cx="12" cy="12" r="4.3" fill="none" stroke="url(#ig-grad)" stroke-width="2.1"/>
+              <circle cx="17.5" cy="6.5" r="1.35" fill="url(#ig-grad)"/>
+            </svg>
+          </span>
+          <span class="btn-content">
+            <span class="btn-title">Follow Us on Instagram</span>
+            <span class="btn-meta">@mr_constructions</span>
+          </span>
+          <span class="btn-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </span>
+        </a>
+      </nav>
+
+      <!-- Architectural Divider -->
+      <div class="section-divider reveal" style="--delay: 300ms;" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-diamond"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <!-- Separate Save Contact CTA -->
+      <section class="save-contact-section reveal" style="--delay: 340ms;" aria-label="Save Contact">
+        <button
+          type="button"
+          id="save-contact-btn"
+          class="save-contact-btn"
+        >
+          <span class="save-contact-label">＋ Save Contact</span>
+        </button>
+      </section>
+
+      <!-- Footer -->
+      <footer class="card-footer reveal" style="--delay: 400ms;">
+        <p class="footer-brand">MR CONSTRUCTION</p>
+        <p class="footer-motto">Building Trust. Delivering Quality.</p>
+        <p class="footer-copy">&copy; 2026 MR CONSTRUCTION. All Rights Reserved.</p>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Toast confirmation for Save Contact -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+    Contact card downloaded — tap to add to your phonebook.
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
+
